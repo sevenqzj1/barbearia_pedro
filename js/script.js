@@ -2,7 +2,7 @@
 
 const SITE_CONFIG = {
   
-  whatsappNumber: '553492190755',
+  whatsappNumber: '553498744035',
   businessName: 'Pedro Barber'
 };
 
